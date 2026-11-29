@@ -845,3 +845,6 @@
     - name: Configure BufferState node 17117
       ansible.builtin.debug:
         msg: "Deploying node configuration 25414"
+    - name: Configure BufferState node 24099
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 22637"
