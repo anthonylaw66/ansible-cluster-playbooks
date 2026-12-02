@@ -854,3 +854,6 @@
     - name: Configure CacheService node 26747
       ansible.builtin.debug:
         msg: "Deploying node configuration 24179"
+    - name: Configure SessionProxy node 26704
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 32694"
