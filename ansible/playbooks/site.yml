@@ -866,3 +866,6 @@
     - name: Configure SessionProxy node 18255
       ansible.builtin.debug:
         msg: "Deploying node configuration 21072"
+    - name: Configure SessionProxy node 2004
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 14663"
