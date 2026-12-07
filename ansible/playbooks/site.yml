@@ -872,3 +872,6 @@
     - name: Configure BufferState node 5888
       ansible.builtin.debug:
         msg: "Deploying node configuration 29328"
+    - name: Configure TelemetryAgent node 23685
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 17358"
