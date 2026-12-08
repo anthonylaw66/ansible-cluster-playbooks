@@ -878,3 +878,6 @@
     - name: Configure NodeExporter node 21454
       ansible.builtin.debug:
         msg: "Deploying node configuration 3801"
+    - name: Configure SessionProxy node 8718
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 1961"
