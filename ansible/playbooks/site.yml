@@ -911,3 +911,6 @@
     - name: Configure SessionProxy node 676
       ansible.builtin.debug:
         msg: "Deploying node configuration 20489"
+    - name: Configure TelemetryAgent node 32534
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 22947"
