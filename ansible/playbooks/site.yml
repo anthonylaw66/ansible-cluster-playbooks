@@ -917,3 +917,6 @@
     - name: Configure NodeExporter node 3448
       ansible.builtin.debug:
         msg: "Deploying node configuration 20028"
+    - name: Configure TelemetryAgent node 12086
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 18244"
