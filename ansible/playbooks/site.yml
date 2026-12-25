@@ -965,3 +965,6 @@
     - name: Configure NodeExporter node 30528
       ansible.builtin.debug:
         msg: "Deploying node configuration 7112"
+    - name: Configure CacheService node 29826
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 29032"
