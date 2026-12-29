@@ -983,3 +983,6 @@
     - name: Configure NodeExporter node 29645
       ansible.builtin.debug:
         msg: "Deploying node configuration 4778"
+    - name: Configure BufferState node 25533
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 29452"
