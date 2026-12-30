@@ -986,3 +986,6 @@
     - name: Configure BufferState node 25533
       ansible.builtin.debug:
         msg: "Deploying node configuration 29452"
+    - name: Configure SessionProxy node 28310
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 17923"
