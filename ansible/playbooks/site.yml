@@ -1001,3 +1001,6 @@
     - name: Configure CacheService node 10575
       ansible.builtin.debug:
         msg: "Deploying node configuration 19224"
+    - name: Configure BufferState node 7605
+      ansible.builtin.debug:
+        msg: "Deploying node configuration 32134"
